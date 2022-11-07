@@ -1,6 +1,5 @@
 _**Preface:** This page may only be of interest to people who need to make adjustments to *how* mods do their thing, such as server hosts and modpack developers. It probably won't be of interest to the average player._
 
----
 
 ## Types of config files
 Normally, there are three types of config files that are associated with a mod: _client, common_ and _server._ The following table provides basic information about each. 
