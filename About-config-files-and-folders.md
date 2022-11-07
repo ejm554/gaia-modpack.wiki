@@ -19,6 +19,30 @@ The following files are used by the Create mod, but note that some mods will onl
 * `create-common.toml`
 * `create-server.toml`
 
+### Details about each type [^DetailsAboutEachType]
+**COMMON:**
+* Common mod config for configuration that needs to be loaded on both environments.
+* Loaded on both servers and clients.
+* Stored in the global config directory.
+* Not synced.
+* Suffix is "-common" by default.
+
+**CLIENT:**
+* Client config is for configuration affecting the ONLY client state such as graphical options.
+* Only loaded on the client side.
+* Stored in the global config directory.
+* Not synced.
+* Suffix is "-client" by default.
+
+**SERVER:**
+* Server type config is configuration that is associated with a server instance.
+* Only loaded during server startup.
+* Stored in a server/save specific "serverconfig" directory.
+* Synced to clients during connection.
+* Suffix is "-server" by default.
+
+Note: In some older versions, there may also be an additional type, "PLAYER", which is for configuration that is associated with a player, e.g., preferences around machine states.
+
 ## Formats of config files
 - Config files are often written in JSON or TOML formats, which can opened and modified in a standard text editor.
 - File extensions usually match these formats (`.json`, `.toml`), but other extensions can be found also, e.g., `.cfg`, `.ini`, and `.properties`.
@@ -27,3 +51,5 @@ The following files are used by the Create mod, but note that some mods will onl
 Some mods use config files that don't follow this standard naming pattern.
 - They might not use a non-default file suffix, or they might not use any suffix.
 - They might nest a collection of config files into an additional folder.
+
+[^DetailsAboutEachType]: Source: [MinecraftForge JavaDocs](https://github.com/MinecraftForge/MinecraftForge/blob/c3e0b071a268b02537f9d79ef8e7cd9b100db416/fmlcore/src/main/java/net/minecraftforge/fml/config/ModConfig.java#L108-L136)
