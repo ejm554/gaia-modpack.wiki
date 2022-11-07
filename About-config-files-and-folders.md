@@ -19,7 +19,7 @@ The following files are used by the Create mod, but note that some mods will onl
 * `create-common.toml`
 * `create-server.toml`
 
-### Details about each type [^DetailsAboutEachType]
+### Details about each type [^1]
 **COMMON:**
 * Common mod config for configuration that needs to be loaded on both environments.
 * Loaded on both servers and clients.
@@ -52,4 +52,4 @@ Some mods use config files that don't follow this standard naming pattern.
 - They might not use a non-default file suffix, or they might not use any suffix.
 - They might nest a collection of config files into an additional folder.
 
-[^DetailsAboutEachType]: Source: [MinecraftForge JavaDocs](https://github.com/MinecraftForge/MinecraftForge/blob/c3e0b071a268b02537f9d79ef8e7cd9b100db416/fmlcore/src/main/java/net/minecraftforge/fml/config/ModConfig.java#L108-L136)
+[^1]: Source: [MinecraftForge JavaDocs](https://github.com/MinecraftForge/MinecraftForge/blob/c3e0b071a268b02537f9d79ef8e7cd9b100db416/fmlcore/src/main/java/net/minecraftforge/fml/config/ModConfig.java#L108-L136)
